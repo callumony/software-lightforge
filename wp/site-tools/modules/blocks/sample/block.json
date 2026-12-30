@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge-sample/offer",
+	"title": "Sample: opening offer",
+	"category": "widgets",
+	"icon": "tag",
+	"description": "A sample for developers: text, a link, a picture and a last day, shown until that day has passed.",
+	"textdomain": "liteforge-site-tools",
+	"attributes": {
+		"heading": { "type": "string", "default": "" },
+		"text": { "type": "string", "default": "" },
+		"linkText": { "type": "string", "default": "" },
+		"url": { "type": "string", "default": "" },
+		"imageId": { "type": "integer", "default": 0 },
+		"lastDay": { "type": "string", "default": "" },
+		"canClose": { "type": "boolean", "default": false }
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"color": { "background": true, "text": true, "link": true },
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true }
+	},
+	"example": { "attributes": { "heading": "Free check this week", "text": "Bring your bicycle in for a look.", "linkText": "Book a time", "url": "#" } },
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

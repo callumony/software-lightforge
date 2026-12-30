@@ -1,0 +1,51 @@
+# The same commands a maintainer runs locally. No step lowers a threshold.
+name: Check
+# Runs only when somebody starts it on the Actions page.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  unit:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run test:unit
+      - run: node scripts/build-ui.ts
+      - run: npm audit --omit=dev --audit-level=high
+  release:
+    needs: unit
+    runs-on: windows-latest
+    timeout-minutes: 180
+    env:
+      LITEFORGE_HOME: ${{ github.workspace }}\.liteforge
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24, cache: npm }
+      - uses: actions/cache@v4
+        with:
+          path: .liteforge/downloads
+          key: tools-${{ hashFiles('config/pins.json', 'config/pins.lock.json') }}
+      - run: npm ci
+      - run: npm run setup
+      - run: node scripts/test.ts image exporters integration negative
+      - run: npm run release -- fixtures/fernhollow "Fernhollow Cycle Works" --out=${{ runner.temp }}\release
+      # The report and archives are evidence for this repository's sample site, which contains no private data.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sample-release
+          path: |
+            ${{ runner.temp }}\release
+            .liteforge/cache/release/**/evidence/report.html
+            .liteforge/cache/release/**/evidence/checks/*.json
+          retention-days: 14

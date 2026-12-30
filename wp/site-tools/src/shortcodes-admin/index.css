@@ -1,0 +1,5 @@
+.lfst-shortcodes { margin: 16px 0 24px; }
+.lfst-shortcodes code { overflow-wrap: anywhere; }
+.lfst-shortcodes-taken { margin: 6px 0 0; color: #8a2424; }
+.lfst-shortcodes-do { display: flex; gap: 12px; align-items: center; }
+.lfst-shortcodes-others { display: flex; flex-wrap: wrap; gap: 6px; }

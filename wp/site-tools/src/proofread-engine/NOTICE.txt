@@ -1,0 +1,11 @@
+Third-party data in this folder
+
+words.gz is a list of English words. It is a changed version of the en_US, en_GB-ise, en_AU and en_CA Hunspell dictionaries of
+2020-12-07, which are made from SCOWL (Spell Checker Oriented Word Lists), http://wordlist.aspell.net
+Copyright 2000-2016 Kevin Atkinson, and others named in LICENSE-words.txt, which has their terms in full.
+
+What was changed: every form of a word is written out, words from newer language were added, words with digits were left out, and
+each word has a mark for how common it is and in which countries it is used. How common a word is comes from the sizes of SCOWL.
+
+The terms are permissive and compatible with the GNU General Public License, version 2 or any later version. The code beside the
+list is part of this software and has its licence.

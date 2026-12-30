@@ -1,0 +1,21 @@
+{
+  "$comment": "Pinned local verification toolchain. sha256 values are enforced by scripts/setup.ts. Entries with sha256 null are recorded in config/pins.lock.json on first download and enforced from then on.",
+  "version": 1,
+  "tools": {
+    "php84": { "version": "8.4.29", "url": "https://windows.php.net/downloads/releases/php-8.4.29-nts-Win32-vs17-x64.zip", "archiveUrl": "https://windows.php.net/downloads/releases/archives/php-8.4.29-nts-Win32-vs17-x64.zip", "sha256": "ed349675f2a8d34dd19867285465ee594e24157c4969c1fe7538366892f0eaa6", "type": "zip" },
+    "php81": { "version": "8.1.34", "url": "https://windows.php.net/downloads/releases/php-8.1.34-nts-Win32-vs16-x64.zip", "archiveUrl": "https://windows.php.net/downloads/releases/archives/php-8.1.34-nts-Win32-vs16-x64.zip", "sha256": "9cfe246cb144076c16f5913a3ef88a474c3dd7e60f0f0c8bb95faf68674016cc", "type": "zip" },
+    "mariadb": { "version": "12.3.4", "url": "https://downloads.mariadb.org/rest-api/mariadb/12.3.4/mariadb-12.3.4-winx64.zip", "sha256": "178020ae8ff7d0caf77b5a3ad7e33e574e13001352d31b02503f97224e4b1f77", "type": "zip" },
+    "caddy": { "version": "2.11.9", "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_windows_amd64.zip", "sha512": "98753d5d42650383d00619ac70917a217141f9e92314185bf6c1b8b439cfcfdf8393da0ebb4675c8cb3b23d29a19aabe99dc5aca64fa1bfc3a1ba22509b06871", "sha256": null, "type": "zip" },
+    "wpcli": { "version": "3.0.1", "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar", "sha256": null, "type": "file", "file": "wp-cli.phar" },
+    "composer": { "version": "2.11.4", "url": "https://getcomposer.org/download/2.11.4/composer.phar", "sha256": null, "type": "file", "file": "composer.phar" },
+    "wp72": { "version": "7.2", "url": "https://downloads.wordpress.org/release/wordpress-7.2.zip", "sha256": null, "type": "zip" },
+    "wp70": { "version": "7.0.9", "url": "https://downloads.wordpress.org/release/wordpress-7.0.9.zip", "sha256": null, "type": "zip" },
+    "kadence395": { "version": "3.9.5", "url": "https://downloads.wordpress.org/plugin/kadence-blocks.3.9.5.zip", "sha256": null, "type": "zip" },
+    "kadence390": { "version": "3.9.0", "url": "https://downloads.wordpress.org/plugin/kadence-blocks.3.9.0.zip", "sha256": null, "type": "zip" },
+    "themecheck": { "version": "20260901", "url": "https://downloads.wordpress.org/plugin/theme-check.20260901.zip", "sha256": null, "type": "zip" }
+  },
+  "matrix": {
+    "primary": { "wp": "wp72", "php": "php84", "kadence": "kadence395" },
+    "minimum": { "wp": "wp70", "php": "php81", "kadence": "kadence390" }
+  }
+}

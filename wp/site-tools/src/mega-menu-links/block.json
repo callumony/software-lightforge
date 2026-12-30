@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge/mega-menu-links",
+	"title": "Menu links",
+	"category": "design",
+	"description": "A list of navigation links inside a mega menu panel.",
+	"keywords": [ "menu", "links", "list" ],
+	"textdomain": "liteforge-site-tools",
+	"ancestor": [ "liteforge/mega-menu-item" ],
+	"allowedBlocks": [ "core/navigation-link", "core/page-list" ],
+	"supports": { "html": false, "reusable": false, "typography": { "fontSize": true } },
+	"editorScript": "file:./index.js"
+}

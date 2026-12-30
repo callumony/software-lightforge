@@ -1,0 +1,5 @@
+.lfst-shortcode-panel h3 { margin: 20px 0 6px; font-size: 13px; }
+.lfst-shortcode-code { display: grid; gap: 8px; justify-items: start; }
+.lfst-shortcode-code code { overflow-wrap: anywhere; }
+.lfst-shortcode-param { display: grid; gap: 8px; justify-items: start; padding: 0 0 16px; }
+.lfst-shortcode-param .components-base-control { width: 100%; }

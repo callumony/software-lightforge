@@ -1,0 +1,27 @@
+.lfst-policies-tab { padding-top: 16px; }
+.lfst-policies-tabs > .components-tab-panel__tabs { border-bottom: 1px solid #dcdcde; flex-wrap: wrap; }
+.lfst-policies h2 { font-size: 14px; margin: 24px 0 12px; }
+.lfst-policies-form > * + *, .lfst-policies-form section > * + * { margin-top: 16px; }
+.lfst-policies-question { display: grid; gap: 8px; padding: 0 0 0 12px; border-left: 3px solid #dcdcde; }
+.lfst-policies-question.is-open { border-left-color: #996800; }
+.lfst-policies-badge { color: #6e4e00; font-weight: 600; }
+.lfst-policies-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 12px 0; }
+.lfst-policies-row.is-fields { align-items: flex-end; }
+.lfst-policies-row.is-fields > .components-base-control { flex: 1 1 180px; }
+.lfst-policies-list, .lfst-policies-places { list-style: disc; margin: 8px 0 8px 18px; }
+.lfst-policies-places { margin-top: 0; }
+.lfst-policies-cards, .lfst-policies-lines { list-style: none; margin: 16px 0; padding: 0; }
+.lfst-policies-cards > li { border: 1px solid #dcdcde; margin: 0 0 16px; padding: 16px; }
+.lfst-policies-cards > li > :first-child { margin-top: 0; }
+.lfst-policies-page { border-left: 3px solid #dcdcde; padding-left: 12px; margin: 12px 0; }
+.lfst-policies-status { font-weight: 600; }
+.lfst-policies-status.is-reviewed { color: #005c12; }
+.lfst-policies-status.is-look { color: #8a2424; }
+.lfst-policies-lines > li { margin: 0; padding: 4px 8px; }
+.lfst-policies-lines .is-added { background: #edfaef; }
+.lfst-policies-lines .is-removed { background: #fcf0f1; }
+.lfst-policies details { margin: 12px 0; }
+.lfst-policies summary { cursor: pointer; width: fit-content; }
+.lfst-policies details .lfst-policies-form { padding: 12px 0 4px; max-width: 420px; }
+.lfst-policies table { table-layout: auto; }
+.lfst-policies :is(td, th, li, p, dd) { overflow-wrap: anywhere; }

@@ -1,0 +1,12 @@
+.lf-setup { max-width: 920px; }
+.lf-setup__lead { font-size: 15px; }
+.lf-setup__section { background: #fff; border: 1px solid #dcdcde; margin: 16px 0; padding: 4px 24px 20px; }
+.lf-setup__option { display: flex; gap: 10px; margin: 14px 0; }
+.lf-setup__option input { margin-top: 2px; }
+.lf-setup__option label { font-weight: 600; }
+.lf-setup__option .description { margin: 2px 0 0; }
+.lf-setup progress { height: 14px; width: 100%; }
+.lf-setup__links { display: grid; gap: 12px 24px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); margin: 12px 0 0; }
+.lf-setup__links li { margin: 0; }
+.lf-setup__links a { font-size: 14px; font-weight: 600; }
+.lf-setup__links p { color: #50575e; margin: 2px 0 0; overflow-wrap: anywhere; }

@@ -1,0 +1,30 @@
+.lfst-tabs { display: flex; gap: 24px; align-items: flex-start; margin-top: 16px; }
+.lfst-tabs > nav { flex: 0 0 210px; }
+.lfst-tabs > nav h2 { margin: 20px 0 4px; padding: 0 12px; font-size: 12px; font-weight: 600; color: #50575e; }
+.lfst-tabs > nav ul { margin: 0; }
+.lfst-tabs > nav li { margin: 0; }
+.lfst-tabs > nav button { width: 100%; padding: 7px 12px; border: 0; border-radius: 4px; background: none; font: inherit; color: inherit; text-align: start; cursor: pointer; }
+.lfst-tabs > nav button:hover { background: #dcdcde; }
+.lfst-tabs > nav button[aria-current] { background: var(--wp-admin-theme-color, #2271b1); color: #fff; }
+.lfst-tabs > nav button:focus-visible { outline: 2px solid var(--wp-admin-theme-color, #2271b1); outline-offset: 2px; }
+.lfst-content { flex: 1; min-width: 0; max-width: 960px; }
+.lfst-panel > h2:first-child { margin: 4px 0 8px; font-size: 20px; }
+.lfst-overview { width: 100%; border-collapse: collapse; }
+.lfst-overview :is(td, th) { padding: 12px 12px 12px 0; border-top: 1px solid #dcdcde; text-align: start; vertical-align: baseline; }
+.lfst-overview th { font-weight: 600; white-space: nowrap; }
+.lfst-level { display: inline-block; padding: 2px 8px; border-radius: 3px; background: #f0f0f1; color: #3c434a; white-space: nowrap; }
+.lfst-level.is-problem { background: #fcf0f1; color: #8a2424; }
+.lfst-level.is-look { background: #fcf9e8; color: #6e4e00; }
+.lfst-level.is-good { background: #edfaef; color: #005c12; }
+.lfst-panel { background: #fff; border: 1px solid #dcdcde; padding: 16px 24px 24px; }
+.lfst-panel .components-notice { margin: 0 0 16px; }
+.lfst-form > * + *, .lfst-panel > .components-base-control + .components-base-control { margin-top: 20px; }
+.lfst-field { border: 0; margin: 0; padding: 0; }
+.lfst-field legend { font-weight: 600; margin-bottom: 8px; }
+@media (max-width: 782px) {
+	.lfst-tabs { flex-direction: column; }
+	.lfst-tabs > nav { flex: none; width: 100%; }
+	.lfst-content { width: 100%; }
+	.lfst-overview :is(tr, td, th) { display: block; padding: 2px 0; border: 0; }
+	.lfst-overview tr { padding: 12px 0; border-top: 1px solid #dcdcde; }
+}

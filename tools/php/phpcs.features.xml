@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<ruleset name="Liteforge site features">
+	<description>WordPress Coding Standards for the site features.</description>
+	<arg name="extensions" value="php"/>
+	<exclude-pattern>*/build/*</exclude-pattern>
+	<exclude-pattern>*/node_modules/*</exclude-pattern>
+	<rule ref="WordPress">
+		<!-- Files are named by feature, and classes follow the class- convention. -->
+		<exclude name="WordPress.Files.FileName.NotHyphenatedLowercase"/>
+		<!-- Line-ending spacing and alignment are cosmetic and vary with editors. -->
+		<exclude name="Generic.Formatting.MultipleStatementAlignment"/>
+		<exclude name="WordPress.Arrays.MultipleStatementAlignment"/>
+		<exclude name="WordPress.Arrays.ArrayDeclarationSpacing.ArrayItemNoNewLine"/>
+		<exclude name="WordPress.Arrays.ArrayDeclarationSpacing.AssociativeArrayFound"/>
+		<exclude name="Universal.Operators.DisallowShortTernary"/>
+	</rule>
+	<!-- module.php is the fixed entry file of every feature. -->
+	<rule ref="WordPress.Files.FileName.InvalidClassFileName">
+		<exclude-pattern>*/module\.php</exclude-pattern>
+	</rule>
+	<rule ref="WordPress.WP.DeprecatedFunctions"/>
+	<config name="minimum_wp_version" value="7.0"/>
+</ruleset>

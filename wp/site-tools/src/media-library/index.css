@@ -1,0 +1,73 @@
+.lfst-folders { box-sizing: border-box; color: #1d2327; font-size: 13px; line-height: 1.4; padding: 12px; }
+.lfst-folders *, .lfst-folders *::before { box-sizing: border-box; }
+.lfst-folders ul { list-style: none; margin: 0; padding: 0; }
+.lfst-folders li { margin: 0; }
+.lfst-folders ul ul { padding-left: 14px; }
+.lfst-folder-row { align-items: center; display: flex; }
+.lfst-folder-toggle { background: none; border: 0; border-radius: 2px; color: inherit; flex: 0 0 20px; height: 24px; padding: 0; }
+button.lfst-folder-toggle, .lfst-folder { cursor: pointer; }
+.lfst-folder { align-items: center; background: none; border: 1px solid transparent; border-radius: 3px; color: inherit; display: flex; flex: 1; font: inherit; gap: 6px; min-height: 30px; min-width: 0; padding: 3px 6px; text-align: left; }
+.lfst-folder:hover { background: #f0f0f1; }
+.lfst-folder[aria-current] { background: #e5f0f8; font-weight: 600; }
+.lfst-folder:focus-visible, .lfst-folder-toggle:focus-visible { outline: 2px solid var(--wp-admin-theme-color, #2271b1); outline-offset: 0; }
+.lfst-folder.is-over { background: #e5f0f8; border: 1px dashed var(--wp-admin-theme-color, #2271b1); }
+.lfst-folder > *, .lfst-folder-toggle > * { pointer-events: none; }
+.lfst-folder-name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lfst-folder-count { color: #50575e; font-weight: 400; }
+.lfst-folder-icon.is-none { color: #787c82; }
+.lfst-folder-icon.is-red { color: #d63638; }
+.lfst-folder-icon.is-orange { color: #d9730d; }
+.lfst-folder-icon.is-yellow { color: #bd8600; }
+.lfst-folder-icon.is-green { color: #00844b; }
+.lfst-folder-icon.is-blue { color: #2271b1; }
+.lfst-folder-icon.is-purple { color: #8249c7; }
+.lfst-folder-icon.is-grey { color: #1d2327; }
+.lfst-folders-actions { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+.lfst-folders-form { background: #f6f7f7; border: 1px solid #dcdcde; margin: 0 0 12px; padding: 10px; }
+.lfst-folders-form label { display: block; margin-bottom: 8px; }
+.lfst-folders-form label > span { display: block; margin-bottom: 4px; }
+.lfst-folders-form input, .lfst-folders-form select { float: none; margin: 0; max-width: 100%; width: 100%; }
+.lfst-folders-form p { margin: 0 0 8px; }
+.lfst-folders-note { color: #50575e; font-size: 12px; margin: 8px 0; }
+.lfst-folders-status { margin: 0; }
+.lfst-folders-error { color: #b32d2e; margin: 0 0 8px; }
+.lfst-folders-drag { background: #1d2327; border-radius: 3px; color: #fff; left: 0; padding: 6px 12px; position: fixed; top: -100px; z-index: 200000; }
+
+/* Media windows position their parts absolutely. The repeated class outranks the rules of WordPress. */
+.media-modal .has-lfst-folders .lfst-folders-mount { border-right: 1px solid #dcdcde; box-sizing: border-box; bottom: 0; left: 0; overflow: auto; position: absolute; top: 0; width: 240px; }
+.media-modal .has-lfst-folders.has-lfst-folders .media-toolbar,
+.media-modal .has-lfst-folders.has-lfst-folders:not(.has-load-more) .attachments,
+.media-modal .has-lfst-folders.has-lfst-folders.has-load-more .attachments-wrapper,
+.media-modal .has-lfst-folders.has-lfst-folders .uploader-inline { left: 240px; }
+
+/* Media Library: grid and list. */
+.media-frame.mode-grid .attachments-browser.has-lfst-folders { display: grid; gap: 0 20px; grid-template-columns: 240px minmax(0, 1fr); }
+.media-frame.mode-grid .attachments-browser.has-lfst-folders > * { grid-column: 2; min-width: 0; }
+.media-frame.mode-grid .attachments-browser.has-lfst-folders > .lfst-folders-mount { align-self: start; grid-column: 1; grid-row: 1 / span 20; }
+.media-frame.mode-grid .lfst-folders-mount, .lfst-folders-list > .lfst-folders-mount { background: #fff; border: 1px solid #dcdcde; margin: 10px 0 20px; }
+.lfst-folders-list { display: grid; gap: 0 20px; grid-template-columns: 240px minmax(0, 1fr); }
+.lfst-folders-list > .lfst-folders-mount { align-self: start; }
+.fixed .column-lfst_folder { width: 12%; }
+
+@media (max-width: 900px) {
+	.lfst-folders-tree { max-height: 180px; overflow: auto; }
+	.lfst-folder { min-height: 40px; }
+	.lfst-folders-actions .button { min-height: 36px; }
+	.lfst-folders-list, .media-frame.mode-grid .attachments-browser.has-lfst-folders { display: block; }
+	.media-modal .has-lfst-folders .lfst-folders-mount { width: 180px; }
+	.media-modal .has-lfst-folders.has-lfst-folders .media-toolbar,
+	.media-modal .has-lfst-folders.has-lfst-folders:not(.has-load-more) .attachments,
+	.media-modal .has-lfst-folders.has-lfst-folders.has-load-more .attachments-wrapper,
+	.media-modal .has-lfst-folders.has-lfst-folders .uploader-inline { left: 180px; }
+}
+
+@media (max-width: 640px) {
+	.media-modal .attachments-browser.has-lfst-folders { overflow: auto; }
+	.media-modal .has-lfst-folders.has-lfst-folders .lfst-folders-mount,
+	.media-modal .has-lfst-folders.has-lfst-folders.has-lfst-folders .media-toolbar,
+	.media-modal .has-lfst-folders.has-lfst-folders.has-lfst-folders:not(.has-load-more) .attachments,
+	.media-modal .has-lfst-folders.has-lfst-folders.has-lfst-folders.has-load-more .attachments-wrapper,
+	.media-modal .has-lfst-folders.has-lfst-folders.has-lfst-folders .uploader-inline { border-right: 0; height: auto; overflow: visible; position: static; width: auto; }
+	.media-modal .has-lfst-folders .media-toolbar::after { clear: both; content: ""; display: block; }
+	.media-modal .has-lfst-folders .uploader-inline-content { position: static; }
+}

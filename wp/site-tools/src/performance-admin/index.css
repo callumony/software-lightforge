@@ -1,0 +1,43 @@
+.lfst-speed-tab { padding-top: 16px; }
+.lfst-speed h3 { margin: 28px 0 8px; }
+.lfst-speed h4 { margin: 16px 0 4px; }
+.lfst-speed-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 16px 0; }
+.lfst-speed-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0 8px; }
+.lfst-speed-place { overflow: hidden; pointer-events: none; }
+.lfst-speed-place iframe { display: block; border: 0; transform-origin: 0 0; background: #fff; max-width: none; outline: 1px solid #dcdcde; }
+.lfst-speed-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 16px 0; padding: 0; list-style: none; }
+.lfst-speed-tiles li { margin: 0; border: 1px solid #dcdcde; padding: 12px; }
+.lfst-speed-tiles strong { display: block; font-size: 20px; line-height: 1.4; }
+.lfst-speed-tiles small { display: block; margin-top: 6px; color: #50575e; }
+.lfst-speed-grade { display: inline-block; border-left: 4px solid; padding-left: 6px; font-size: 12px; }
+.lfst-speed-grade[data-grade="good"] { border-color: #007017; }
+.lfst-speed-grade[data-grade="fair"] { border-color: #dba617; }
+.lfst-speed-grade[data-grade="poor"] { border-color: #d63638; }
+.lfst-speed-list { margin: 0 0 24px; padding: 0; list-style: none; }
+.lfst-speed-list > li { margin: 0 0 8px; border: 1px solid #dcdcde; border-left: 4px solid #2271b1; }
+.lfst-speed-list > [data-level="high"] { border-left-color: #d63638; }
+.lfst-speed-list > [data-level="medium"] { border-left-color: #dba617; }
+.lfst-speed-list summary { cursor: pointer; padding: 10px 12px; }
+.lfst-speed-body { padding: 0 12px 12px; }
+.lfst-speed-items { margin: 8px 0; padding-left: 20px; list-style: disc; overflow-wrap: anywhere; }
+.lfst-speed-details > details, .lfst-speed-largest { margin-bottom: 8px; border: 1px solid #dcdcde; padding: 0 12px; }
+.lfst-speed-details > details[open], .lfst-speed-largest[open] { padding-bottom: 12px; }
+.lfst-speed-details summary, .lfst-speed-largest summary { cursor: pointer; margin: 0 -12px; padding: 10px 12px; }
+.lfst-speed-largest { margin-top: 12px; }
+.lfst-speed-scroll { overflow-x: auto; }
+.lfst-speed td, .lfst-speed th { overflow-wrap: anywhere; }
+.lfst-speed tbody th { font-weight: 400; }
+.lfst-speed-queries li { margin-bottom: 8px; overflow-wrap: anywhere; }
+.lfst-speed [data-change="less"] { color: #007017; }
+.lfst-speed [data-change="more"] { color: #b32d2e; }
+.lfst-speed-few { color: #50575e; }
+.lfst-speed-fixes { margin: 0; padding: 0; list-style: none; }
+.lfst-speed-fixes > li { display: flex; gap: 16px; align-items: flex-start; justify-content: space-between; margin: 0; border-top: 1px solid #dcdcde; padding: 16px 0; }
+.lfst-speed-fixes h3 { margin: 0 0 4px; font-size: 14px; }
+.lfst-speed-fixes p { margin: 0; }
+.lfst-speed-fixes button { flex: none; }
+.lfst-speed-on { margin-left: 4px; border: 1px solid #007017; border-radius: 2px; padding: 0 6px; color: #007017; font-size: 12px; font-weight: 400; }
+.lfst-speed pre { border: 1px solid #dcdcde; background: #f6f7f7; padding: 12px; overflow: auto; white-space: pre; }
+@media (max-width: 600px) {
+	.lfst-speed-fixes > li { flex-direction: column; }
+}

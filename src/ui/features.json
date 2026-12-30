@@ -1,0 +1,167 @@
+[
+ {
+  "id": "accessibility",
+  "title": "Accessibility",
+  "description": "Checks pages for things that shut out people with a disability, lists what you have to check by hand, and writes a draft of an accessibility statement."
+ },
+ {
+  "id": "activity",
+  "title": "Activity log",
+  "description": "Records who changed content, plugins, users and settings, and when. It stores names of things, not their content, and no IP addresses."
+ },
+ {
+  "id": "ai",
+  "title": "Writing help (AI)",
+  "description": "Suggests wording, headlines, search descriptions and image descriptions in the editor, using your own account at an AI provider. Does nothing until you save a key."
+ },
+ {
+  "id": "backups",
+  "title": "Backups",
+  "description": "Copies your site now or on a schedule, checks every copy, and puts one back when something goes wrong."
+ },
+ {
+  "id": "blocks",
+  "title": "Your own blocks",
+  "description": "For developers: a block placed in the \"blocks\" folder of the theme works right away. A complete sample is included."
+ },
+ {
+  "id": "brand",
+  "title": "Brand kit",
+  "description": "Colors, fonts, logos, the site icon, sharing defaults and the look of the login page."
+ },
+ {
+  "id": "checklist",
+  "title": "Publishing checks",
+  "description": "Checks posts and pages against your list of must-haves before they are published, and keeps a log."
+ },
+ {
+  "id": "connections",
+  "title": "Connections",
+  "description": "Connects the site to analytics, ads, search and contact services such as Google, Meta and HubSpot."
+ },
+ {
+  "id": "consent",
+  "title": "Consent",
+  "description": "Asks visitors before analytics, marketing and other optional services run, and lets them change their mind."
+ },
+ {
+  "id": "forms",
+  "title": "Forms",
+  "description": "Contact and enquiry forms made from blocks, sent to you by email."
+ },
+ {
+  "id": "gtm",
+  "title": "Google Tag Manager",
+  "description": "Loads your container after the visitor agrees, and sends it a few events without personal data."
+ },
+ {
+  "id": "indexing",
+  "title": "Search indexing",
+  "description": "Tells search engines about new and changed pages, submits the sitemap to Google and shows which pages Google has indexed."
+ },
+ {
+  "id": "inspector",
+  "title": "Find where this lives",
+  "description": "Adds “Inspect” to the admin bar while you look at the site. Point at any part of a page to see where it is stored, which plugin or theme makes it, and where to edit it."
+ },
+ {
+  "id": "layout",
+  "title": "Layout regions",
+  "description": "Named areas for sidebars, the header, the footer and the space around content, with settings for the whole site, one post type or one page."
+ },
+ {
+  "id": "library",
+  "title": "Private library",
+  "description": "Keeps files, folders, ZIP files and web pages for administrators only, and shows them as cards like a course catalogue."
+ },
+ {
+  "id": "mail",
+  "title": "Email",
+  "description": "Sends the site’s email through your own mail server or provider, and shows whether it works."
+ },
+ {
+  "id": "media",
+  "title": "Media library",
+  "description": "Folders for files, smaller WebP images and a default alt text for every upload."
+ },
+ {
+  "id": "mega-menu",
+  "title": "Mega menu",
+  "description": "Adds menu items with a dropdown or a wide panel of blocks. To insert one, select a link inside a Navigation block, open the block inserter and search for “menu”."
+ },
+ {
+  "id": "performance",
+  "title": "Speed",
+  "description": "Measures how fast a page loads, says what slows it down and how to fix it, and keeps earlier results to compare."
+ },
+ {
+  "id": "plugins",
+  "title": "Plugins",
+  "description": "Installs several plugins at once, and shows in the plugin list what each one is used for on this site."
+ },
+ {
+  "id": "policies",
+  "title": "Privacy, cookie and terms pages",
+  "description": "Drafts a privacy policy, a cookie policy and terms from your answers and from what this site does. You check and publish them yourself."
+ },
+ {
+  "id": "proofread",
+  "title": "Spelling and grammar",
+  "description": "Checks English spelling and common grammar mistakes in the editor. The check runs in your browser and no text is sent to another service."
+ },
+ {
+  "id": "redirects",
+  "title": "Redirects",
+  "description": "Sends visitors from old addresses to new ones, and lists addresses that were not found."
+ },
+ {
+  "id": "roles",
+  "title": "Roles",
+  "description": "Creates roles for people who work on the site, and sets what each role may do."
+ },
+ {
+  "id": "schema",
+  "title": "Structured data",
+  "description": "Describes your organization, pages, articles, products and questions to search engines in one JSON-LD graph per page."
+ },
+ {
+  "id": "security",
+  "title": "Security",
+  "description": "Looks for changed files, suspicious code, weak spots and leftovers, and lets you switch on extra protection."
+ },
+ {
+  "id": "seo",
+  "title": "SEO",
+  "description": "Titles, descriptions, canonical addresses, indexing rules and breadcrumbs."
+ },
+ {
+  "id": "shortcodes",
+  "title": "Shortcodes",
+  "description": "Turns any content into a shortcode: text, images, buttons, forms, lists of posts or HTML. Change it once and every page that uses it changes."
+ },
+ {
+  "id": "social",
+  "title": "Social sharing",
+  "description": "The title, description and image shown when a page is shared, and a block with share links."
+ },
+ {
+  "id": "translate",
+  "title": "Google Translate",
+  "description": "Lets visitors translate pages with Google Translate. Place the Translate block or the shortcode [lfst_translate], or show it on every page."
+ },
+ {
+  "id": "trash",
+  "title": "Trash",
+  "description": "Keeps deleted pages, media, categories, menus, comments, plugins, themes and other records so you can restore them."
+ },
+ {
+  "id": "updates",
+  "title": "Theme updates",
+  "description": "Installs new versions of this theme through WordPress, checks who made them, and puts the old version back if the site stops working."
+ },
+ {
+  "id": "utilities",
+  "title": "Utilities",
+  "description": "A maintenance page, a Duplicate link in the lists of pages and posts, and a cleanup of data that nothing uses."
+ }
+]

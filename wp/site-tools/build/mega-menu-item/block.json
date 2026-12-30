@@ -1,0 +1,87 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge/mega-menu-item",
+	"title": "Mega menu item",
+	"category": "design",
+	"description": "A menu item that opens a dropdown or a wide panel of blocks.",
+	"keywords": [
+		"menu",
+		"dropdown",
+		"submenu",
+		"panel"
+	],
+	"textdomain": "liteforge-site-tools",
+	"parent": [
+		"core/navigation"
+	],
+	"attributes": {
+		"label": {
+			"type": "string",
+			"default": "",
+			"role": "content"
+		},
+		"url": {
+			"type": "string",
+			"default": "",
+			"role": "content"
+		},
+		"opensInNewTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"mode": {
+			"type": "string",
+			"enum": [
+				"dropdown",
+				"panel"
+			],
+			"default": "panel"
+		},
+		"panelWidth": {
+			"type": "string",
+			"enum": [
+				"container",
+				"wide",
+				"full",
+				"custom"
+			],
+			"default": "container"
+		},
+		"customWidth": {
+			"type": "string",
+			"default": "640px"
+		},
+		"panelAlign": {
+			"type": "string",
+			"enum": [
+				"start",
+				"center",
+				"end"
+			],
+			"default": "start"
+		},
+		"columns": {
+			"type": "integer",
+			"minimum": 1,
+			"maximum": 6,
+			"default": 3
+		}
+	},
+	"usesContext": [
+		"submenuVisibility",
+		"overlayTextColor",
+		"customOverlayTextColor",
+		"overlayBackgroundColor",
+		"customOverlayBackgroundColor"
+	],
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"viewScript": "file:./view.js",
+	"style": "file:./style.css",
+	"version": "f2def69d30acbdf1"
+}

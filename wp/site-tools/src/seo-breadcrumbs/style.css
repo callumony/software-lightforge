@@ -1,0 +1,5 @@
+.wp-block-liteforge-breadcrumbs ol { display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
+.wp-block-liteforge-breadcrumbs li { margin: 0; overflow-wrap: anywhere; }
+.wp-block-liteforge-breadcrumbs.has-text-align-center ol { justify-content: center; }
+.wp-block-liteforge-breadcrumbs.has-text-align-right ol { justify-content: flex-end; }
+.lfst-breadcrumbs__separator { margin-inline: 0.5em; }

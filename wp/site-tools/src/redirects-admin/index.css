@@ -1,0 +1,16 @@
+.lfst-redirects-tab { padding-top: 16px; }
+.lfst-redirects > .components-tab-panel__tabs { border-bottom: 1px solid #dcdcde; flex-wrap: wrap; }
+.lfst-redirect-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin: 12px 0; }
+.lfst-redirect-row > .components-base-control { flex: 1 1 160px; }
+.lfst-redirect-row > span { align-self: center; }
+.lfst-redirect-table { margin-top: 12px; }
+.lfst-redirect-table code, .lfst-redirect-table a:not(.components-button) { overflow-wrap: anywhere; }
+.lfst-redirect-problem { color: #8a2424; }
+.lfst-redirect-external { border-left: 4px solid #dba617; background: #fcf9e8; padding: 8px 12px; margin: 8px 0 0; }
+.lfst-redirect-issues .components-notice { margin: 0 0 8px; }
+.lfst-redirect-issues:focus { outline: none; }
+.lfst-redirect-offers { border: 1px solid #dcdcde; padding: 0 16px 12px; margin-bottom: 16px; }
+.lfst-redirect-offers li { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.lfst-redirect-offers li > span { flex: 1 1 200px; }
+.lfst-redirect-test { margin-top: 24px; }
+.lfst-redirect-editor details > .lfst-form, .lfst-redirect-test > form { margin-top: 12px; }

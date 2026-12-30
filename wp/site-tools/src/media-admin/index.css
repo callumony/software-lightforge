@@ -1,0 +1,11 @@
+.lfst-media-group { border-top: 1px solid #dcdcde; margin-top: 24px; padding-top: 8px; }
+.lfst-media-totals { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 12px 0; }
+.lfst-media-totals li { margin: 0; }
+.lfst-media-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.lfst-media-job { background: #f6f7f7; border: 1px solid #dcdcde; margin: 16px 0; padding: 4px 16px; }
+.lfst-media-job progress { width: 100%; }
+.lfst-media-state { font-weight: 400; margin-left: 8px; }
+.lfst-media-report { margin-bottom: 12px; }
+.lfst-media-report summary { cursor: pointer; font-weight: 600; }
+.lfst-media-report ul { max-height: 320px; overflow: auto; }
+.lfst-media-report code { overflow-wrap: anywhere; }

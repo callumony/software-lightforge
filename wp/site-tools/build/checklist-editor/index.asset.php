@@ -1,0 +1,1 @@
+<?php return array( 'dependencies' => array( 'wp-a11y', 'wp-api-fetch', 'wp-block-editor', 'wp-components', 'wp-core-data', 'wp-data', 'wp-editor', 'wp-element', 'wp-hooks', 'wp-i18n', 'wp-notices', 'wp-plugins' ), 'version' => 'bc35b60c03f8e619' );

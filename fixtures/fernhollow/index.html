@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fernhollow Cycle Works | Bicycle repair and wheel building</title>
+  <meta name="description" content="A two-bench bicycle workshop repairing, rebuilding and tuning bikes for daily riders.">
+  <meta property="og:image" content="images/workshop.jpg">
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+  <style>
+    .hero { background: var(--moss-pale); }
+    .hero-note { font-size: 0.95rem; color: var(--ink-soft); }
+    .hero-note strong { color: var(--clay); }
+  </style>
+</head>
+<body class="home">
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="index.html"><img src="images/mark.svg" alt="" width="36" height="36"><span>Fernhollow Cycle Works</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services/index.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Your bike, running the way it should</h1>
+          <p class="lead">We strip, clean, true and tune bicycles in a two-bench workshop beside the canal. Most repairs are ready the next working day.</p>
+          <p class="actions"><a class="button" href="contact.html">Book a repair</a> <a class="button button-quiet" href="services/index.html#prices">See prices</a></p>
+          <p class="hero-note">Open <strong>Tuesday to Saturday</strong>, 8:30 to 17:30.</p>
+        </div>
+        <div class="hero-media">
+          <img src="images/workshop.jpg" alt="A bicycle clamped in a repair stand beside a tool wall" width="1200" height="900">
+        </div>
+      </div>
+    </section>
+    <section class="services" id="services">
+      <div class="wrap">
+        <h2>What we do most</h2>
+        <p class="section-intro">Three jobs cover nearly everything that comes through the door.</p>
+        <div class="card-grid">
+          <article class="card">
+            <img src="images/wheel.png" alt="A bicycle wheel in a truing stand" width="640" height="480">
+            <h3>Wheel building</h3>
+            <p>Hand-laced wheels, tensioned evenly and checked again after your first hundred miles.</p>
+            <a href="services/index.html#wheels">Wheel options</a>
+          </article>
+          <article class="card">
+            <img src="images/drivetrain.png" alt="A chain running over a cassette" width="640" height="480">
+            <h3>Drivetrain service</h3>
+            <p>Chain, cassette and rings cleaned, measured and replaced only when they are worn.</p>
+            <a href="services/index.html#drivetrain">Drivetrain service</a>
+          </article>
+          <article class="card">
+            <img src="images/brakes.png" alt="A disc brake caliper and rotor" width="640" height="480">
+            <h3>Brake overhaul</h3>
+            <p>Hydraulic bleeds, new pads and rotors faced so the lever feels firm and quiet.</p>
+            <a href="services/index.html#brakes">Brake overhaul</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="questions">
+      <div class="wrap narrow">
+        <h2>Before you drop it off</h2>
+        <div class="accordion" data-accordion>
+          <div class="accordion-item">
+            <h3><button type="button" aria-expanded="true" aria-controls="faq-1" id="faq-1-button">Do I need an appointment?</button></h3>
+            <div id="faq-1" role="region" aria-labelledby="faq-1-button"><p>Punctures and small adjustments are walk-in. Book ahead for a full service or a wheel build.</p></div>
+          </div>
+          <div class="accordion-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-button">Can you work on electric bikes?</button></h3>
+            <div id="faq-2" role="region" aria-labelledby="faq-2-button" hidden><p>Yes for wheels, brakes and gears. We do not open batteries or motor units.</p></div>
+          </div>
+          <div class="accordion-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-button">What happens if you find more damage?</button></h3>
+            <div id="faq-3" role="region" aria-labelledby="faq-3-button" hidden><p>We call with a price before we touch anything that was not on the original ticket.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="download">
+      <div class="wrap download-row">
+        <div>
+          <h2>Check your own bike first</h2>
+          <p>Our one-page safety check takes ten minutes and needs no tools.</p>
+        </div>
+        <a class="button" href="downloads/safety-check.pdf" download>Download the safety check</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <h2>Fernhollow Cycle Works</h2>
+        <p>4 Lock Lane, Fernhollow</p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="tel:+441632960144">01632 960144</a></li>
+          <li><a href="mailto:bench@fernhollow.example">bench@fernhollow.example</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Hours</h2>
+        <p>Tuesday to Saturday<br>8:30 to 17:30</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>

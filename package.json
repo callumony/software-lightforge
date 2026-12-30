@@ -1,0 +1,71 @@
+{
+  "name": "liteforge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first converter from static websites to installable WordPress block themes.",
+  "type": "module",
+  "license": "GPL-2.0-or-later",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "bin": {
+    "liteforge": "bin/liteforge.mjs"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.ts",
+    "health": "node bin/liteforge.mjs health",
+    "build": "node scripts/build-wp.ts && node scripts/build-ui.ts",
+    "start": "node bin/liteforge.mjs start",
+    "stop": "node bin/liteforge.mjs stop",
+    "typecheck": "tsc --noEmit && tsc -p tests/site-tools",
+    "test": "node scripts/test.ts",
+    "test:unit": "node scripts/test.ts unit",
+    "release": "node scripts/release.ts",
+    "export": "node scripts/export.ts",
+    "draft": "node scripts/draft.ts",
+    "env:start": "node bin/liteforge.mjs env start",
+    "env:stop": "node bin/liteforge.mjs env stop"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "acorn": "8.19.2",
+    "acorn-walk": "8.3.5",
+    "css-select": "7.0.0",
+    "css-tree": "3.2.1",
+    "dom-serializer": "3.2.0",
+    "domhandler": "6.0.1",
+    "fontkit": "2.0.4",
+    "parse5": "8.1.1",
+    "parse5-htmlparser2-tree-adapter": "8.0.2",
+    "playwright": "1.66.1",
+    "preact": "11.3.0",
+    "sanitize-html": "2.19.0",
+    "sharp": "0.35.6",
+    "tesseract.js": "7.0.0",
+    "yauzl": "3.4.0",
+    "yazl": "3.3.1"
+  },
+  "devDependencies": {
+    "@shopify/theme-check-node": "4.2.0",
+    "@types/css-tree": "3.2.0",
+    "@types/fontkit": "2.0.9",
+    "@types/node": "26.6.12",
+    "@types/sanitize-html": "2.16.2",
+    "@types/yauzl": "3.4.0",
+    "@types/yazl": "3.3.1",
+    "axe-core": "4.14.1",
+    "dictionary-en": "4.0.0",
+    "dictionary-en-au": "3.0.0",
+    "dictionary-en-ca": "3.0.0",
+    "dictionary-en-gb": "3.0.0",
+    "esbuild": "0.28.2",
+    "lighthouse": "13.9.1",
+    "liquidjs": "10.31.2",
+    "oxlint": "1.100.0",
+    "pixelmatch": "8.0.0",
+    "stylelint": "17.16.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "wordlist-english": "1.2.1"
+  }
+}

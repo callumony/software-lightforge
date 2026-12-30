@@ -1,0 +1,20 @@
+.lfst-roles-grid { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; align-items: start; margin-top: 16px; }
+.lfst-roles-list { margin: 0 0 16px; padding: 0; list-style: none; }
+.lfst-roles-list li { margin: 0 0 4px; }
+.lfst-roles-list button { display: grid; gap: 2px; width: 100%; padding: 10px 12px; border: 1px solid transparent; border-radius: 4px; background: none; text-align: start; font: inherit; color: inherit; cursor: pointer; }
+.lfst-roles-list button:hover { background: #f0f0f1; }
+.lfst-roles-list button[aria-current="true"] { border-color: var(--wp-admin-theme-color); background: #fff; }
+.lfst-roles-list button:focus-visible { outline: 2px solid var(--wp-admin-theme-color); outline-offset: 1px; }
+.lfst-roles-list span { color: #50575e; }
+.lfst-role { display: grid; gap: 20px; }
+.lfst-role-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+.lfst-role-head .components-base-control { flex: 1 1 240px; }
+.lfst-role fieldset { margin: 0; padding: 0; border: 0; }
+.lfst-role legend { margin-bottom: 8px; font-size: 14px; font-weight: 600; }
+.lfst-role-caps { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px 24px; margin-top: 12px; padding-inline-start: 24px; }
+.lfst-role-save { position: sticky; bottom: 0; display: flex; gap: 12px; align-items: center; padding: 12px 0; background: #f0f0f1; }
+.lfst-role-new { display: grid; gap: 16px; justify-items: start; }
+.lfst-role-new .components-base-control { width: 100%; }
+.lfst-role-list { padding-inline-start: 20px; list-style: disc; }
+.lfst-role-buttons { display: flex; gap: 8px; }
+@media (max-width: 960px) { .lfst-roles-grid { grid-template-columns: minmax(0, 1fr); } }

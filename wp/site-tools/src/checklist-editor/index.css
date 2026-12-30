@@ -1,0 +1,13 @@
+.lfst-checklist, .lfst-checklist ul { list-style: none; margin: 0; padding: 0; }
+.lfst-checklist > li { margin: 0 0 12px; padding: 0 0 0 10px; border-left: 3px solid #dcdcde; overflow-wrap: anywhere; }
+.lfst-checklist > .is-must { border-left-color: #b32d2e; }
+.lfst-checklist > .is-nice { border-left-color: #996800; }
+.lfst-checklist p { margin: 4px 0; }
+.lfst-checklist ul li { display: flex; flex-wrap: wrap; gap: 2px 12px; margin: 4px 0; }
+.lfst-checklist ul li > span { flex: 1 1 100%; }
+.lfst-checklist-panel h3, .lfst-checklist-prepublish h3, .lfst-checklist-modal h2 { font-size: 13px; margin: 16px 0 8px; }
+.lfst-checklist-panel .components-notice, .lfst-checklist-prepublish .components-notice { margin: 0; }
+.lfst-checklist-decision { border: 1px solid #b32d2e; border-radius: 2px; padding: 12px; margin: 0 0 16px; }
+.lfst-checklist-decision > p:first-child { margin-top: 0; }
+.lfst-checklist-problem { color: #b32d2e; margin: 4px 0 0; }
+.lfst-checklist-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }

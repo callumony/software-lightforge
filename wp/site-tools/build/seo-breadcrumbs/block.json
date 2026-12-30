@@ -1,0 +1,61 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge/breadcrumbs",
+	"title": "Breadcrumb trail",
+	"category": "theme",
+	"icon": "arrow-right-alt2",
+	"description": "Links from the home page to the current page.",
+	"keywords": [
+		"breadcrumbs",
+		"navigation",
+		"path"
+	],
+	"textdomain": "liteforge-site-tools",
+	"attributes": {
+		"showHome": {
+			"type": "boolean",
+			"default": true
+		},
+		"homeLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"showCurrent": {
+			"type": "boolean",
+			"default": true
+		},
+		"separator": {
+			"type": "string",
+			"default": "/"
+		}
+	},
+	"usesContext": [
+		"postId"
+	],
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		],
+		"color": {
+			"gradients": true,
+			"link": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true,
+			"textAlign": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php",
+	"version": "ae2183cb17e9bebb"
+}

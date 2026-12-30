@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.cache/
+*.log
+vendor/
+coverage/
+releases/
+
+# Private: never publish
+liteforge-key-backup*
+*.pem

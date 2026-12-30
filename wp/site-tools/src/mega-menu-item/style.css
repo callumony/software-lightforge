@@ -1,0 +1,161 @@
+.wp-block-navigation .wp-block-navigation-item.lfst-mega {
+	display: block;
+}
+
+.lfst-mega__bar {
+	align-items: center;
+	display: flex;
+	gap: 0.25em;
+}
+
+.wp-block-navigation .lfst-mega__toggle.lfst-mega__toggle {
+	align-items: center;
+	background: none;
+	border: 0;
+	color: inherit;
+	cursor: pointer;
+	display: inline-flex;
+	font: inherit;
+	gap: 0.4em;
+	justify-content: center;
+	letter-spacing: inherit;
+	min-height: 24px;
+	min-width: 24px;
+	padding: 0;
+	text-transform: inherit;
+}
+
+.lfst-mega__toggle:focus-visible,
+.lfst-mega__link:focus-visible {
+	outline: 2px solid currentcolor;
+	outline-offset: -2px;
+}
+
+.lfst-mega__icon {
+	flex: none;
+}
+
+.lfst-mega__toggle[aria-expanded="true"] .lfst-mega__icon {
+	transform: rotate(180deg);
+}
+
+.lfst-mega__panel {
+	--lfst-mm-width: var(--wp--style--global--content-size, 800px);
+	background-color: var(--wp--preset--color--base, #fff);
+	border: 1px solid color-mix(in srgb, currentcolor 20%, transparent);
+	box-shadow: 0 12px 32px rgb(0 0 0 / 12%);
+	box-sizing: border-box;
+	color: var(--wp--preset--color--contrast, #000);
+	display: none;
+	gap: clamp(1rem, 2.5vw, 2rem);
+	grid-template-columns: repeat(var(--lfst-mm-columns, 1), minmax(0, 1fr));
+	max-height: var(--lfst-mm-max-h, none);
+	overflow-y: auto;
+	overscroll-behavior: contain;
+	padding: clamp(1rem, 2.5vw, 2rem);
+	position: absolute;
+	inset-block-start: 100%;
+	left: var(--lfst-mm-x, 0);
+	white-space: normal;
+	width: min(var(--lfst-mm-width), var(--lfst-mm-max, calc(100vw - 16px)));
+	z-index: 100;
+}
+
+.lfst-mega.opens-up > .lfst-mega__panel {
+	inset-block: auto 100%;
+}
+
+.lfst-mega.is-mode-dropdown > .lfst-mega__panel {
+	--lfst-mm-width: 16rem;
+	gap: 0.5rem;
+	padding: 0.75rem 1rem;
+}
+
+.lfst-mega.is-width-wide > .lfst-mega__panel {
+	--lfst-mm-width: var(--wp--style--global--wide-size, 1200px);
+}
+
+.lfst-mega.is-width-full > .lfst-mega__panel {
+	--lfst-mm-width: 100vw;
+	border-inline: 0;
+}
+
+.lfst-mega.is-open > .lfst-mega__panel {
+	display: grid;
+}
+
+.lfst-mega__panel > * {
+	margin-block: 0;
+	min-width: 0;
+}
+
+.wp-block-navigation .lfst-mega-links {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5em;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+/* Without the view script the panel follows hover and focus, and spans the viewport so it cannot be cut off. */
+:root:not(.lfst-mega-js) .lfst-mega:not(.block-editor-block-list__block):is(:hover, :focus-within) > .lfst-mega__panel {
+	display: grid;
+	inset: auto 8px;
+	max-height: 70vh;
+	position: fixed;
+	width: auto;
+}
+
+@media (max-width: 781px) {
+	.lfst-mega__panel {
+		--lfst-mm-columns: 1 !important;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.lfst-mega__icon {
+		transition: transform 0.15s;
+	}
+
+	.lfst-mega.is-open > .lfst-mega__panel {
+		animation: lfst-mega-in 0.15s ease-out;
+	}
+
+	@keyframes lfst-mega-in {
+		from {
+			opacity: 0;
+			transform: translateY(-4px);
+		}
+	}
+}
+
+/* Inside the core overlay menu each item is an accordion. */
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item.lfst-mega {
+	display: block !important;
+	width: 100%;
+}
+
+.is-menu-open .lfst-mega__bar {
+	gap: 0.75em;
+	justify-content: var(--navigation-layout-justification-setting, flex-start);
+}
+
+.is-menu-open .lfst-mega .lfst-mega__toggle.lfst-mega__toggle {
+	min-height: 44px;
+	min-width: 44px;
+}
+
+.is-menu-open .lfst-mega > .lfst-mega__panel {
+	--lfst-mm-columns: 1 !important;
+	animation: none;
+	background: none !important;
+	border: 0;
+	box-shadow: none;
+	color: inherit !important;
+	max-height: none;
+	padding: 0.5rem 0 1rem 1rem;
+	position: static;
+	text-align: start;
+	width: 100%;
+}

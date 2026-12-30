@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge/region",
+	"title": "Layout region",
+	"category": "theme",
+	"description": "Shows a named region: its template part, or its widgets when widget areas are on. Empty regions take no space.",
+	"keywords": [
+		"sidebar",
+		"widget",
+		"footer",
+		"area"
+	],
+	"textdomain": "liteforge-site-tools",
+	"attributes": {
+		"region": {
+			"type": "string",
+			"enum": [
+				"header-utility",
+				"sidebar-primary",
+				"sidebar-secondary",
+				"content-before",
+				"content-after",
+				"footer-1",
+				"footer-2",
+				"footer-3",
+				"footer-4"
+			],
+			"default": "sidebar-primary"
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css",
+	"version": "a70bbef7463838db"
+}

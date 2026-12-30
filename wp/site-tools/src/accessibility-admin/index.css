@@ -1,0 +1,30 @@
+.lfst-a11y-tab { padding-top: 16px; }
+.lfst-a11y > .components-tab-panel__tabs { border-bottom: 1px solid #dcdcde; flex-wrap: wrap; }
+.lfst-a11y h3 { font-size: 14px; margin: 24px 0 8px; }
+.lfst-a11y h4 { font-size: 14px; margin: 0 0 4px; }
+.lfst-a11y .lfst-form { max-width: 560px; }
+.lfst-a11y-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin: 12px 0; }
+.lfst-a11y-row > .components-base-control { flex: 1 1 180px; }
+.lfst-a11y-row > span { align-self: center; }
+.lfst-a11y-pages { table-layout: auto; }
+.lfst-a11y-pages :is(td, th) { vertical-align: top; overflow-wrap: anywhere; }
+.lfst-a11y-pages :is(td, th):first-child { width: 28px; }
+.lfst-a11y-pages p { margin: 0 0 4px; }
+.lfst-a11y-running { margin: 12px 0; }
+.lfst-a11y-running[hidden] { display: none; }
+.lfst-a11y-progress { width: 100%; }
+.lfst-a11y-stage { position: sticky; top: 40px; width: 320px; max-width: 100%; height: 320px; margin: 12px 0; border: 1px solid #dcdcde; overflow: hidden; background: #f6f7f7; }
+.lfst-a11y-stage iframe { max-width: none; border: 0; background: #fff; transform-origin: 0 0; pointer-events: none; }
+.lfst-a11y-findings, .lfst-a11y-list { list-style: none; margin: 0; }
+.lfst-a11y-finding { margin: 0; padding: 16px 0; border-top: 1px solid #dcdcde; }
+.lfst-a11y-finding > p { max-width: 70ch; }
+.lfst-a11y-facts { margin-top: 0; }
+.lfst-a11y summary { cursor: pointer; width: fit-content; }
+.lfst-a11y-items { margin: 12px 0 0 20px; }
+.lfst-a11y-items > li { margin-bottom: 16px; }
+.lfst-a11y-code { margin: 4px 0; padding: 8px; background: #f6f7f7; white-space: pre-wrap; overflow-wrap: anywhere; }
+.lfst-a11y-colour { display: inline-block; width: 12px; height: 12px; border: 1px solid #8c8f94; vertical-align: -1px; }
+.lfst-a11y-list > li { margin: 0; padding: 10px 0; border-top: 1px solid #dcdcde; }
+.lfst-a11y-test { max-width: 70ch; padding: 4px 0 8px 16px; }
+.lfst-a11y-test form > * + * { margin-top: 12px; }
+.lfst-a11y-limits { list-style: disc; margin-inline-start: 20px; }

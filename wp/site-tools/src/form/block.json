@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge/form",
+	"title": "Form",
+	"category": "widgets",
+	"icon": "email",
+	"description": "A form that emails you what visitors enter.",
+	"keywords": [ "contact", "email", "enquiry" ],
+	"textdomain": "liteforge-site-tools",
+	"attributes": {
+		"formId": { "type": "string", "default": "" },
+		"successMessage": { "type": "string", "default": "" },
+		"errorMessage": { "type": "string", "default": "" },
+		"recipient": { "type": "string", "default": "default" },
+		"subject": { "type": "string", "default": "" },
+		"redirect": { "type": "string", "default": "" },
+		"storeEntries": { "type": "boolean", "default": false }
+	},
+	"usesContext": [ "postId" ],
+	"providesContext": { "liteforge/formId": "formId" },
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ],
+		"color": { "background": true, "text": true, "link": true },
+		"spacing": { "padding": true, "margin": true },
+		"typography": { "fontSize": true, "lineHeight": true }
+	},
+	"styles": [
+		{ "name": "plain", "label": "Plain", "isDefault": true },
+		{ "name": "stacked", "label": "Stacked" }
+	],
+	"editorScript": "file:./index.js",
+	"viewScript": "file:./view.js",
+	"style": "file:./style.css"
+}

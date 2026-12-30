@@ -1,0 +1,7 @@
+{
+  // A missing item fails these tests by itself, so lists do not need a check at every use.
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "noUncheckedIndexedAccess": false },
+  "include": ["."],
+  "exclude": []
+}

@@ -1,0 +1,28 @@
+includes:
+	- vendor/szepeviktor/phpstan-wordpress/extension.neon
+parameters:
+	level: 6
+	treatPhpDocTypesAsCertain: false
+	dynamicConstantNames:
+		- WP_CLI
+		- LFST_IN_THEME
+		- MEDIA_TRASH
+		- COOKIEPATH
+	reportUnmatchedIgnoredErrors: false
+	bootstrapFiles:
+		- phpstan-bootstrap.php
+	scanDirectories:
+		- ../../wp/site-tools/includes
+		- ../../wp/site-tools/modules
+	scanFiles:
+		- third-party.stub.php
+	ignoreErrors:
+		# WordPress and the module include these files inside a method, which supplies the variables.
+		-
+			identifier: variable.undefined
+			paths:
+				- */build/*/render.php
+				- */modules/consent/template.php
+		# Core returns untyped arrays in many places. Shapes are described where they matter.
+		- identifier: missingType.iterableValue
+		- identifier: missingType.generics

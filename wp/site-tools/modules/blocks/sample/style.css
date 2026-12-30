@@ -1,0 +1,5 @@
+/* Used on the site and in the editor. Colours, spacing and text size come from the block settings. */
+.wp-block-liteforge-sample-offer { padding: var(--wp--preset--spacing--40, 1.5rem); border: 1px solid currentcolor; }
+.wp-block-liteforge-sample-offer > :first-child { margin-block-start: 0; }
+.wp-block-liteforge-sample-offer img { max-width: 100%; height: auto; }
+.wp-block-liteforge-sample-offer > button { padding: 0.5em 1em; border: 1px solid currentcolor; background: none; color: inherit; font: inherit; cursor: pointer; }

@@ -1,0 +1,88 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge/share",
+	"title": "Share links",
+	"category": "widgets",
+	"icon": "share",
+	"description": "Links for sharing the current page. Nothing loads from a social network until a visitor follows a link.",
+	"keywords": [
+		"social",
+		"share",
+		"copy link"
+	],
+	"textdomain": "liteforge-site-tools",
+	"attributes": {
+		"networks": {
+			"type": "array",
+			"items": {
+				"type": "string",
+				"enum": [
+					"facebook",
+					"x",
+					"linkedin",
+					"pinterest",
+					"reddit",
+					"whatsapp",
+					"bluesky",
+					"mastodon",
+					"email",
+					"copy",
+					"native"
+				]
+			},
+			"default": [
+				"facebook",
+				"x",
+				"linkedin",
+				"email",
+				"copy"
+			]
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"display": {
+			"type": "string",
+			"enum": [
+				"both",
+				"icon",
+				"text"
+			],
+			"default": "both"
+		},
+		"mastodonServer": {
+			"type": "string",
+			"default": "mastodon.social"
+		}
+	},
+	"usesContext": [
+		"postId"
+	],
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		],
+		"color": {
+			"gradients": true,
+			"link": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"viewScript": "file:./view.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php",
+	"version": "b149812f6e5ca8e6"
+}

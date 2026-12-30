@@ -1,0 +1,35 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge/translate",
+	"title": "Translate",
+	"category": "widgets",
+	"icon": "translation",
+	"description": "A menu that lets visitors translate the page with Google Translate.",
+	"keywords": [
+		"language",
+		"google"
+	],
+	"textdomain": "liteforge-site-tools",
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": true,
+		"color": {
+			"gradients": false,
+			"link": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php",
+	"version": "97c07f069f8aef87"
+}

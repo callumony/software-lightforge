@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge/brand-logo",
+	"title": "Brand logo",
+	"category": "theme",
+	"icon": "format-image",
+	"description": "Shows a logo from the brand kit. When the logo changes there, it changes everywhere this block is used.",
+	"keywords": [ "logo", "brand", "dark" ],
+	"textdomain": "liteforge-site-tools",
+	"attributes": {
+		"version": { "type": "string", "enum": [ "main", "dark", "icon", "wide" ], "default": "main" },
+		"width": { "type": "integer", "minimum": 0, "maximum": 2000, "default": 160 },
+		"isLink": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"anchor": true,
+		"html": false,
+		"align": true,
+		"color": { "text": false, "background": true },
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

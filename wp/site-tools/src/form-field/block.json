@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge/form-field",
+	"title": "Form field",
+	"category": "widgets",
+	"ancestor": [ "liteforge/form" ],
+	"icon": "edit",
+	"description": "One question in a form.",
+	"keywords": [ "input", "text", "question" ],
+	"textdomain": "liteforge-site-tools",
+	"attributes": {
+		"fieldType": { "type": "string", "default": "text", "enum": [ "text", "email", "tel", "url", "number", "date", "time", "textarea", "select", "radio", "checkbox", "checkbox-group", "hidden", "file" ] },
+		"name": { "type": "string", "default": "" },
+		"label": { "type": "string", "default": "", "role": "content" },
+		"fieldId": { "type": "string", "default": "" },
+		"required": { "type": "boolean", "default": false },
+		"placeholder": { "type": "string", "default": "", "role": "content" },
+		"help": { "type": "string", "default": "", "role": "content" },
+		"autocomplete": { "type": "string", "default": "" },
+		"options": { "type": "array", "default": [], "items": { "type": "object" }, "role": "content" },
+		"defaultValue": { "type": "string", "default": "" },
+		"min": { "type": "string", "default": "" },
+		"max": { "type": "string", "default": "" },
+		"step": { "type": "string", "default": "" },
+		"minLength": { "type": "integer" },
+		"maxLength": { "type": "integer" },
+		"pattern": { "type": "string", "default": "" },
+		"rows": { "type": "integer" },
+		"accept": { "type": "string", "default": "" },
+		"hideLabel": { "type": "boolean", "default": false },
+		"allowPrefill": { "type": "boolean", "default": false }
+	},
+	"usesContext": [ "liteforge/formId" ],
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": { "padding": true, "margin": true }
+	},
+	"editorScript": "file:./index.js"
+}

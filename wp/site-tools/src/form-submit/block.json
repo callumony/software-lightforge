@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge/form-submit",
+	"title": "Submit button",
+	"category": "widgets",
+	"ancestor": [ "liteforge/form" ],
+	"icon": "button",
+	"description": "Sends the form.",
+	"keywords": [ "send" ],
+	"textdomain": "liteforge-site-tools",
+	"attributes": {
+		"text": { "type": "string", "default": "", "role": "content" }
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"color": { "background": true, "text": true, "gradients": true },
+		"spacing": { "padding": true, "margin": true },
+		"typography": { "fontSize": true, "lineHeight": true },
+		"__experimentalBorder": { "color": true, "radius": true, "style": true, "width": true },
+		"shadow": true
+	},
+	"editorScript": "file:./index.js"
+}

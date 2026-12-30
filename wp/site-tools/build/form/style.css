@@ -1,0 +1,11 @@
+.lfst-form-check { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+.lfst-visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.lfst-field-error { color: var(--lfst-error-color, #b32d2e); }
+
+/* Chosen for forms made in the editor. Converted forms keep the styles of their source. :where() lets any theme rule win. */
+:where(.is-style-stacked > *, .is-style-stacked .wp-block-liteforge-form-field) { margin-block: 0 1.25em; }
+:where(.is-style-stacked .wp-block-liteforge-form-field > label, .is-style-stacked legend) { display: block; margin-bottom: 0.35em; font-weight: 600; }
+:where(.is-style-stacked) :where(input:not([type="checkbox"], [type="radio"], [type="file"]), select, textarea) { box-sizing: border-box; width: 100%; padding: 0.6em 0.75em; border: 1px solid; border-radius: 4px; font: inherit; color: inherit; background: transparent; }
+:where(.is-style-stacked fieldset) { margin: 0; padding: 0; border: 0; }
+:where(.is-style-stacked .lfst-option) { display: flex; gap: 0.5em; align-items: baseline; }
+:where(.is-style-stacked) :where(.lfst-field-help, .lfst-field-error) { margin: 0.35em 0 0; font-size: 0.875em; }

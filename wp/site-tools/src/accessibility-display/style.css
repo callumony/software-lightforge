@@ -1,0 +1,32 @@
+.lfst-display { display: none; }
+@supports selector(:popover-open) { [data-lfst-display-ready] .lfst-display { display: block; } }
+.lfst-display-button { position: fixed; z-index: 90; inset-block-end: 16px; inset-inline-end: 16px; }
+.lfst-display :is(button, select) { min-height: 40px; padding: 8px 14px; border: 1px solid #1e1e1e; border-radius: 4px; background: #fff; color: #1e1e1e; font: inherit; font-size: 1rem; line-height: 1.3; cursor: pointer; }
+.lfst-display :is(button, select, input):focus-visible { outline: 3px solid #1e1e1e; outline-offset: 2px; box-shadow: 0 0 0 7px #fff; }
+.lfst-display-panel { position: fixed; inset: auto; inset-block-end: 16px; inset-inline-end: 16px; box-sizing: border-box; width: min(320px, calc(100% - 32px)); max-height: calc(100% - 32px); margin: 0; padding: 16px; overflow: auto; border: 1px solid #1e1e1e; border-radius: 4px; background: #fff; color: #1e1e1e; font-size: 1rem; line-height: 1.4; }
+.lfst-display.is-start :is(.lfst-display-button, .lfst-display-panel) { inset-inline: 16px auto; }
+.lfst-display-panel label { display: flex; gap: 8px; align-items: center; min-height: 36px; }
+.lfst-display-panel .lfst-display-size { flex-wrap: wrap; justify-content: space-between; }
+.lfst-display-panel input { flex: none; width: 20px; height: 20px; margin: 0; }
+.lfst-display-panel p { margin: 8px 0 0; }
+.lfst-display-panel .lfst-display-title { margin: 0 0 8px; font-weight: 700; }
+.lfst-display-panel .lfst-display-actions { display: flex; gap: 8px; margin-top: 12px; }
+[data-lfst-text="1"] body { zoom: 1.15; }
+[data-lfst-text="2"] body { zoom: 1.3; }
+[data-lfst-text="3"] body { zoom: 1.5; }
+[data-lfst-lines] body :is(p, li, dt, dd, td, th, blockquote, figcaption, label) { line-height: 2 !important; }
+[data-lfst-lines] body :is(h1, h2, h3, h4, h5, h6) { line-height: 1.6 !important; }
+[data-lfst-underline] body a { text-decoration: underline !important; }
+[data-lfst-focus] body :focus-visible { outline: 4px solid #000 !important; outline-offset: 3px !important; box-shadow: 0 0 0 10px #ffd400 !important; }
+[data-lfst-still] :is(*, ::before, ::after) { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+[data-lfst-images] body :is(img, video) { opacity: 0 !important; }
+/* Text may lie on these pictures. An even grey keeps both black and white text readable. */
+[data-lfst-images] body .wp-block-cover :is(.wp-block-cover__image-background, .wp-block-cover__video-background) { opacity: 1 !important; filter: contrast(0) brightness(0.92); }
+[data-lfst-contrast] body, [data-lfst-contrast] body :not(svg, svg *, img, video, picture) { border-color: #000 !important; background: #fff !important; color: #000 !important; text-shadow: none !important; }
+[data-lfst-contrast] body :is(a, a *):not(svg, svg *) { color: #0000c8 !important; }
+[data-lfst-contrast] body :is(button, [type="submit"], [type="button"], [role="button"], .wp-block-button__link, .wp-element-button):not(.lfst-display *), [data-lfst-contrast] body :is(button, [role="button"], .wp-block-button__link, .wp-element-button):not(.lfst-display *) :not(svg, svg *) { background: #000 !important; color: #fff !important; }
+[data-lfst-contrast] body svg:not([fill="none"]), [data-lfst-contrast] body svg [fill]:not([fill="none"]) { fill: currentcolor !important; }
+[data-lfst-contrast] body svg [stroke]:not([stroke="none"]) { stroke: currentcolor !important; }
+/* A picture without a background of its own, such as a white logo, would vanish on white. */
+[data-lfst-contrast] body img { background: #757575 !important; }
+@media print { .lfst-display { display: none !important; } }

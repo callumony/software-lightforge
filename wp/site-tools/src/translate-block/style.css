@@ -1,0 +1,11 @@
+.wp-block-liteforge-translate { position: relative; width: fit-content; }
+.wp-block-liteforge-translate summary { cursor: pointer; }
+.wp-block-liteforge-translate ul { display: grid; gap: 2px; max-height: 50vh; margin: 0; padding: 8px; overflow: auto; list-style: none; }
+.wp-block-liteforge-translate:is(details)[open] > ul { position: absolute; z-index: 50; inset-inline-start: 0; min-width: 180px; border: 1px solid currentcolor; background: var(--wp--preset--color--base, #fff); color: var(--wp--preset--color--contrast, #1e1e1e); }
+.wp-block-liteforge-translate li a { display: block; padding: 6px 8px; color: inherit; }
+.lfst-translate-button { padding: 8px 14px; border: 1px solid currentcolor; border-radius: 4px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.lfst-translate-note { margin: 4px 0 0; }
+.lfst-translate-note:empty { display: none; }
+.wp-block-liteforge-translate.is-corner { position: fixed; z-index: 90; inset-block-end: 16px; inset-inline-start: 16px; padding: 8px 14px; border: 1px solid; border-radius: 4px; background: var(--wp--preset--color--base, #fff); color: var(--wp--preset--color--contrast, #1e1e1e); }
+.wp-block-liteforge-translate.is-corner[open] > ul { inset-block-end: calc(100% + 4px); }
+@media print { .wp-block-liteforge-translate { display: none; } }

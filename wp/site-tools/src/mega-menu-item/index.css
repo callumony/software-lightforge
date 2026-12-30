@@ -1,0 +1,20 @@
+.wp-block-navigation .lfst-mega.is-editing > .lfst-mega__panel {
+	display: grid;
+}
+
+.lfst-mega.is-selected,
+.lfst-mega.has-child-selected {
+	z-index: 20;
+}
+
+.wp-block-navigation .lfst-mega__label-button.lfst-mega__label-button {
+	align-items: center;
+	display: inline-flex;
+	gap: 0.4em;
+}
+
+.lfst-mega__panel > .block-list-appender {
+	grid-column: 1 / -1;
+	justify-self: end;
+	position: static;
+}

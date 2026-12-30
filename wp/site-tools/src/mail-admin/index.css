@@ -1,0 +1,24 @@
+.lfst-mail-tab { padding-top: 16px; }
+.lfst-mail-tabs > .components-tab-panel__tabs { border-bottom: 1px solid #dcdcde; flex-wrap: wrap; }
+.lfst-mail h2 { margin-top: 32px; }
+.lfst-mail .components-notice { margin: 12px 0; }
+.lfst-mail fieldset + fieldset { margin-top: 32px; }
+.lfst-mail-provider p { margin: 0 0 8px; }
+.lfst-mail-provider p:last-child { margin: 0; }
+.lfst-mail-actions, .lfst-mail-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 12px 0; }
+.lfst-mail-row { align-items: flex-end; }
+.lfst-mail-row > .components-base-control { flex: 1 1 220px; }
+.lfst-mail-stages { margin: 16px 0; padding: 0; list-style: none; }
+.lfst-mail-stages li { margin: 0 0 8px; padding: 10px 12px; border: 1px solid #dcdcde; border-left: 4px solid #8c8f94; }
+.lfst-mail-stages p { margin: 4px 0 0; }
+.lfst-mail-stages [data-state="ok"] { border-left-color: #00a32a; }
+.lfst-mail-stages [data-state="warning"], .lfst-mail-stages [data-state="missing"] { border-left-color: #dba617; }
+.lfst-mail-stages [data-state="failed"], .lfst-mail-stages [data-state="problem"] { border-left-color: #d63638; }
+.lfst-mail-reply, .lfst-mail code { overflow-wrap: anywhere; }
+.lfst-mail td { overflow-wrap: break-word; }
+.lfst-mail-reply { color: #50575e; }
+.lfst-mail-reason { display: block; margin: 4px 0 8px; white-space: pre-line; }
+.lfst-mail-scroll { overflow-x: auto; }
+.lfst-mail-log { min-width: 640px; }
+.lfst-mail-log td code { display: block; margin-top: 4px; font-size: 11px; background: none; padding: 0; }
+.lfst-mail-log .is-failed strong { color: #8a2424; }

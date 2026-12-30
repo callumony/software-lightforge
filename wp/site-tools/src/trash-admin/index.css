@@ -1,0 +1,14 @@
+.lfst-trash .components-notice { margin: 0 0 16px; }
+.lfst-trash .components-notice p { margin: 0 0 4px; }
+.lfst-trash-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0 8px; }
+.lfst-trash-bar .components-search-control { flex: 1 1 200px; max-width: 320px; }
+.lfst-trash-status { min-height: 24px; margin: 0 0 8px; }
+.lfst-trash-scroll { overflow-x: auto; }
+.lfst-trash-scroll th, .lfst-trash-scroll td { vertical-align: top; }
+.lfst-trash-scroll tbody th { font-weight: 600; overflow-wrap: anywhere; min-width: 140px; }
+.lfst-trash-check { width: 32px; }
+.lfst-trash-pages, .lfst-trash-buttons { display: flex; gap: 12px; align-items: center; margin-top: 16px; }
+.lfst-trash-buttons { justify-content: flex-end; }
+.lfst-trash-preview { border-top: 1px solid #dcdcde; }
+.lfst-trash-preview ul, .components-modal__content > ul { list-style: disc; margin-left: 20px; }
+.lfst-trash-preview li { overflow-wrap: anywhere; }

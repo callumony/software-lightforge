@@ -1,0 +1,10 @@
+.lfst-updates section + section { margin-top: 32px; }
+.lfst-updates .components-notice { margin: 12px 0; }
+.lfst-updates .components-notice p { margin: 0 0 8px; }
+.lfst-updates-version { font-size: 16px; font-weight: 600; }
+.lfst-updates-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 12px 0; }
+.lfst-updates-notes, .lfst-updates-reason { white-space: pre-line; overflow-wrap: anywhere; }
+.lfst-updates-reason { display: block; margin-top: 4px; color: #50575e; }
+.lfst-updates-copies { margin: 0; }
+.lfst-updates-copies li { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin: 0; padding: 10px 0; border-bottom: 1px solid #dcdcde; }
+.lfst-updates-files code { overflow-wrap: anywhere; }

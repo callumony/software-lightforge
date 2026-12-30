@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge/form-embed",
+	"title": "Saved form",
+	"category": "widgets",
+	"icon": "feedback",
+	"description": "Shows a form from your list of forms.",
+	"keywords": [ "contact", "form", "shortcode" ],
+	"textdomain": "liteforge-site-tools",
+	"attributes": {
+		"ref": { "type": "integer", "default": 0 }
+	},
+	"supports": { "html": false },
+	"editorScript": "file:./index.js",
+	"style": "liteforge-form-style"
+}

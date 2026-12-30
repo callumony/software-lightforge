@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "liteforge/consent-settings",
+	"title": "Consent settings",
+	"category": "widgets",
+	"icon": "privacy",
+	"description": "A button that lets visitors change their privacy choices.",
+	"keywords": [ "cookie", "privacy", "consent" ],
+	"textdomain": "liteforge-site-tools",
+	"attributes": {
+		"label": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": true,
+		"color": { "gradients": false },
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true, "lineHeight": true, "textAlign": true }
+	},
+	"editorScript": "file:./index.js",
+	"render": "file:./render.php"
+}
