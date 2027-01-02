@@ -1,10 +1,10 @@
 # Status
 
-Updated 2026-12-30. Each requirement, with its evidence, is in [docs/ACCEPTANCE.md](docs/ACCEPTANCE.md).
+Updated 2026-12-31. Each requirement, with its evidence, is in [docs/ACCEPTANCE.md](docs/ACCEPTANCE.md).
 
-**The sample theme ZIP is `releases/fernhollow-cycle-works/fernhollow-cycle-works.zip`** (30 December 2026). No release check ran on it, because the owner asked to leave tests out. Only its contents were searched: no phone number or email address is left. The build before it, without the changes below, passed the 33 checks of the theme and the install on a clean WordPress 7.2. It was packed by hand from `release.ts --only=none`, so there is no `update.json`.
+**The sample theme 1.0.0 is ready in `releases/fernhollow-cycle-works/`** (31 December 2026). All 36 release checks passed, including the oldest supported versions and the optional plugin. The signed `update.json` was made in the same run.
 
-The repository is https://github.com/callumony/software-lightforge (public, `origin`, branch `main`). It is built into the ZIP as the update address. Before the first update, run the release below in full with `--updates=https://github.com/callumony/software-lightforge`, then attach the ZIP and `update.json` to a GitHub release.
+The repository is https://github.com/callumony/software-lightforge (public, `origin`, branch `main`). It is built into the ZIP as the update address. Next: create the GitHub release `v1.0.0` with `fernhollow-cycle-works.zip` and `update.json` attached. The next version needs a higher number: add `--version=1.1.0 --updates=https://github.com/callumony/software-lightforge` to the release command below.
 
 ## Resume
 
@@ -34,7 +34,7 @@ All of it was run by hand. None of it has automated tests.
 
 - `tests/image/design.test.ts` was written for the older picture conversion. Some of its expectations may be out of date.
 - Tests of spelling, images and the settings page have not run since those parts were changed.
-- `archive-minimum` and `archive-plugin` have not run on the current code. Form delivery to the preset address was not tried on a live site.
+- Form delivery to the preset address was not tried on a live site.
 
 ## Not tried
 
